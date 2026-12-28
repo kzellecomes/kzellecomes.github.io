@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kzel Lecomes portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for an executive assistant and digital marketing freelancer who builds online presence for startups and established businesses, with gentle load and hover animations and a scrolling tools strip. Visitors scroll through services, a featured case study with website screenshots, other projects, project pop-up galleries with descriptions, logo designs, video samples, an experience timeline, tools, education, a certificate gallery with an enlarge view, client recommendations, references, an about section and contact links. Deep maroon and warm cream with a caramel accent, condensed bold headings, an arch-framed portrait, floating animated cards and gentle scroll and hover motion. Mentions AI-assisted work. Similar to a freelancer landing page or online resume.">
+<meta name="claude:search" content="A one-page personal portfolio website for an executive assistant and digital marketing freelancer who builds online presence for startups and established businesses, with gentle load and hover animations and a scrolling tools strip. Visitors scroll through services, a featured case study with website screenshots, other projects, project pop-up galleries with descriptions, logo designs, edited client videos, an experience timeline, tools, education, a certificate gallery with an enlarge view, client recommendations, references, an about section and contact links. Deep maroon and warm cream with a caramel accent, condensed bold headings, an arch-framed portrait, floating animated cards and gentle scroll and hover motion. Mentions AI-assisted work. Similar to a freelancer landing page or online resume.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -270,8 +270,8 @@ button.shot{display:block;width:100%;padding:0;cursor:zoom-in;position:relative;
 <p class="lead">Tap a logo to see it larger.</p>
 <div class="gal" id="designs"></div>
 
-<div class="subrow"><h3 class="sub">Video samples</h3><div class="vnav"><button id="vprev" aria-label="Previous video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button id="vnext" aria-label="Next video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
-<div class="vids" id="vids" tabindex="0" aria-label="Video samples"></div>
+<div class="subrow"><div><h3 class="sub">Videos I edited</h3><p class="lead" style="margin-top:8px">Short-form videos and ads I edited for clients, for Facebook, Instagram and TikTok.</p></div><div class="vnav"><button id="vprev" aria-label="Previous video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button id="vnext" aria-label="Next video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+<div class="vids" id="vids" tabindex="0" aria-label="Videos I edited"></div>
 </div>
 </section>
 
@@ -653,10 +653,10 @@ lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 lb.addEventListener('keydown', e => { if (!lb.classList.contains('single')) return; if (e.key === 'ArrowLeft') go(-1); if (e.key === 'ArrowRight') go(1); });
 
 const vids = [
- ['videos/agency-meta-ad','Insurance agency','Meta ad video: "Haven\'t reviewed your insurance lately?"'],
- ['videos/fixmymac-why-we-exist','FixMyMac','"Why we exist" brand Reel'],
- ['videos/fixmymac-week3','FixMyMac','"Inside look at FixMyMac" Reel'],
- ['videos/fixmymac-what-we-do','FixMyMac','"What we do here" Reel']
+ ['videos/agency-meta-ad','Insurance agency','Meta ad I edited: "Haven\'t reviewed your insurance lately?"'],
+ ['videos/fixmymac-why-we-exist','FixMyMac','"Why we exist" brand Reel I edited'],
+ ['videos/fixmymac-week3','FixMyMac','"Inside look at FixMyMac" Reel I edited'],
+ ['videos/fixmymac-what-we-do','FixMyMac','"What we do here" Reel I edited']
 ];
 $('vids').innerHTML = vids.map(([f,c,t]) => `<figure class="vc"><video controls playsinline preload="none" poster="${f}.jpg" aria-label="${esc(c)}: ${esc(t)}"><source src="${f}.mp4" type="video/mp4"></video><figcaption><b>${esc(c)}</b>${esc(t)}</figcaption></figure>`).join('');
 document.querySelectorAll('.vc video').forEach(v => v.addEventListener('play', () => document.querySelectorAll('.vc video').forEach(o => { if (o !== v) o.pause(); })));
