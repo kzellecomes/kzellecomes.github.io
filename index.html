@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kzel Lecomes portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for an executive assistant and digital marketing freelancer who builds online presence for startups and established businesses, with gentle load and hover animations and a scrolling tools strip. Visitors scroll through services, a featured case study with website screenshots, other projects, project pop-up galleries with descriptions, logo designs, video samples, an experience timeline, tools, education, a certificate gallery with an enlarge view, references, an about section and contact links. Deep maroon and warm cream with a caramel accent, condensed bold headings, an arch-framed portrait, floating animated cards and gentle scroll and hover motion. Mentions AI-assisted work. Similar to a freelancer landing page or online resume.">
+<meta name="claude:search" content="A one-page personal portfolio website for an executive assistant and digital marketing freelancer who builds online presence for startups and established businesses, with gentle load and hover animations and a scrolling tools strip. Visitors scroll through services, a featured case study with website screenshots, other projects, project pop-up galleries with descriptions, logo designs, video samples, an experience timeline, tools, education, a certificate gallery with an enlarge view, client recommendations, references, an about section and contact links. Deep maroon and warm cream with a caramel accent, condensed bold headings, an arch-framed portrait, floating animated cards and gentle scroll and hover motion. Mentions AI-assisted work. Similar to a freelancer landing page or online resume.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -69,7 +69,7 @@ a:focus-visible,button:focus-visible,.vids:focus-visible{outline:3px solid var(-
 <a class="logo" href="#top" aria-label="Kzel Lecomes, back to top"><img src="images/kl-logo.png" alt="KL Kzel Lecomes logo" width="303" height="257"></a>
 <button id="menu" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav class="links" id="links" aria-label="Main">
-<a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a>
+<a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#recommendations">Reviews</a><a href="#about">About</a>
 <a class="btn fill" href="#contact">Get in touch</a>
 </nav>
 </div>
@@ -358,6 +358,52 @@ button.shot{display:block;width:100%;padding:0;cursor:zoom-in;position:relative;
 .refs p{color:var(--mute);font-size:15px;margin-top:2px}
 .note{color:var(--mute);font-size:15px;margin-top:20px}
 </style>
+<style>
+#recommendations{background:var(--cream)}
+#recommendations+#references{padding-top:0}
+.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:40px;align-items:stretch}
+.recs .ini{color:#fff;background:#4b1113}
+.recs figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:18px;position:relative}
+.recs svg.q{color:var(--cara)}
+.recs blockquote{margin:0;font-size:18px;line-height:1.6;color:var(--ink)}
+.recs blockquote p+p{margin-top:12px}
+.recs details summary{cursor:pointer;color:var(--cop);font-weight:600;font-size:15px;margin-top:4px;list-style:none;min-height:44px;display:flex;align-items:center}
+.recs details summary::-webkit-details-marker{display:none}
+.recs details[open] summary{display:none}
+.recs details p{margin-top:12px}
+.recs figcaption{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:18px;margin-top:auto}
+.recs figcaption b{display:block;font-size:16px}
+.recs figcaption span{color:var(--mute);font-size:14px}
+.recs .src{font-size:14px;margin-top:22px;color:var(--mute)}
+</style>
+<section class="band" id="recommendations">
+<div class="wrap">
+<h2>What people say</h2>
+<p class="lead">Recommendations from people I've worked with, shared on LinkedIn.</p>
+<div class="recs">
+<figure>
+<svg class="q" width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 6C4.9 7.2 3.5 9.4 3.5 12.3V18h6v-6H6.6c.1-1.7 1-3 2.6-3.8zM17.2 6c-2.3 1.2-3.7 3.4-3.7 6.3V18h6v-6h-2.9c.1-1.7 1-3 2.6-3.8z"/></svg>
+<blockquote><p>Kzel is very knowledgeable and follows instructions very well. She is a quick learner. Her work is efficient. Kzel makes administrative tasks a breeze. Keen eye for detail.</p></blockquote>
+<figcaption><span class="ini">LP</span><div><b>Linda Pierre</b><span>Chief Executive Officer, Open Arms Cleaning · Client</span></div></figcaption>
+</figure>
+<figure>
+<svg class="q" width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.2 6C4.9 7.2 3.5 9.4 3.5 12.3V18h6v-6H6.6c.1-1.7 1-3 2.6-3.8zM17.2 6c-2.3 1.2-3.7 3.4-3.7 6.3V18h6v-6h-2.9c.1-1.7 1-3 2.6-3.8z"/></svg>
+<blockquote>
+<p>Kzel was creative, proactive, and always willing to contribute. She helped our team explore the untapped potential of social media and was part of the group that laid the foundation for many of the content strategies we continue to use today.</p>
+<details><summary>Read the full recommendation</summary>
+<p>I had the opportunity to work with Kzel during her internship at FIXMYMAC as part of our Social Media Team.</p>
+<p>What I appreciated most was her initiative and willingness to learn. She brought fresh ideas, worked well with the team, and consistently demonstrated professionalism throughout her internship.</p>
+<p>Today, a significant portion of our client inquiries comes from social media, and the groundwork established during that period played an important role in that growth. Kzel was part of that journey, and I am grateful for her contributions.</p>
+<p>I highly recommend Kzel to any organization looking for someone who is creative, dependable, and eager to grow. I am confident she will be a valuable asset wherever she goes.</p>
+</details>
+</blockquote>
+<figcaption><span class="ini">JT</span><div><b>Joash Tubaga</b><span>Co-founder and CEO, FIXY Industry Inc. · Founder, FixMyMac · Managed Kzel directly</span></div></figcaption>
+</figure>
+</div>
+<p class="src">See them on <a href="https://www.linkedin.com/in/kzellecomes/details/recommendations/">my LinkedIn profile</a>.</p>
+</div>
+</section>
+
 <section class="band" id="references">
 <div class="wrap">
 <h2>References</h2>
@@ -636,7 +682,7 @@ $('chips').innerHTML = row(tools.slice(0,7),'') + row(tools.slice(7),'rev');
 const bar = document.querySelector('.nav');
 addEventListener('scroll', () => bar.classList.toggle('down', scrollY > 10), {passive:true});
 
-const refs = [['Linda Pierre','CEO, Open Arms Cleaning'],['Joash Tubaga','Owner and General Manager, FixMyMac'],['Dison','Tutor Manager, AcadSoc']];
+const refs = [['Linda Pierre','Chief Executive Officer, Open Arms Cleaning'],['Joash Tubaga','Co-founder and CEO, FIXY Industry Inc. · Founder, FixMyMac'],['Dison','Tutor Manager, AcadSoc']];
 $('refs').innerHTML = refs.map(([n,t]) => `<article><span class="ini">${n.split(' ').map(s=>s[0]).join('').slice(0,2)}</span><div><h3>${n}</h3><p>${t}</p></div></article>`).join('');
 
 const menu = $('menu'), links = $('links');
