@@ -61,7 +61,7 @@ a:focus-visible,button:focus-visible,.vids:focus-visible{outline:3px solid var(-
 .links a:not(.btn):hover::after{scale:1 1}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .logo{display:flex;align-items:center}
-.logo img,.flogo{height:46px;width:auto}
+.logo img,.flogo{height:46px;width:auto;max-width:none;flex:none;aspect-ratio:303/257;object-fit:contain}
 :root[data-theme=dark] .logo img,:root[data-theme=dark] .flogo{filter:invert(1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo img,:root:not([data-theme=light]) .flogo{filter:invert(1)}}
 .links{display:flex;gap:26px;align-items:center}
@@ -432,7 +432,7 @@ button.shot{display:block;width:100%;padding:0;cursor:zoom-in;position:relative;
 .facts div{border:1px solid var(--line);border-radius:16px;padding:16px}
 .facts b{display:block;font-family:Oswald,sans-serif;font-size:21px;font-weight:600}
 .facts span{color:var(--mute);font-size:14px}
-@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.about .pic{max-width:280px}}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.about .pic{max-width:280px;margin:0 auto 18px;left:-9px}}
 </style>
 <section class="band" id="about">
 <div class="wrap about">
