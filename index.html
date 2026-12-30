@@ -584,6 +584,7 @@ const G = {
   ['images/fmm-myth.jpg','FixMyMac: tech myth of the day post']
  ],
  logos: [
+  ['images/session-logo.jpg','Session & Associates: SA handshake logo'],
   ['images/agency-logo.jpg','Insurance agency: shield and handshake logo'],
   ['images/kl-logo.png','Personal brand: KL monogram logo']
  ],
@@ -621,7 +622,7 @@ $('more').innerHTML = more.map(([n,d,y,g,cv,pos,alt]) => {
 }).join('');
 
 const tile = (g, i, cls) => { const [src, t] = G[g][i], [title, ...rest] = t.split(/: | · /); return `<figure><button class="open ${cls||''}" data-g="${g}" data-i="${i}" aria-label="View ${esc(title)} larger"><img src="${src}" alt="${esc(t)}" loading="lazy"></button><figcaption><b>${esc(title)}</b>${esc(rest.join(' · '))}</figcaption></figure>`; };
-$('designs').innerHTML = G.logos.map((_, i) => tile('logos', i, i === 1 ? 'fit' : '')).join('');
+$('designs').innerHTML = G.logos.map((_, i) => tile('logos', i, i === 2 ? 'fit' : '')).join('');
 $('certs').innerHTML = G.certs.map((_, i) => tile('certs', i, '')).join('');
 document.querySelectorAll('.shots figure').forEach((f, i) => {
  const sh = f.querySelector('.shot'); const b = document.createElement('button');
