@@ -177,10 +177,16 @@ a:focus-visible,button:focus-visible,.vids:focus-visible{outline:3px solid var(-
 .feat li svg{flex:none;margin-top:4px;color:var(--cara)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .tags span{background:rgba(255,255,255,.12);color:var(--on);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
-.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.shots .shot{background:#fff}
+.shots .chatfig{grid-column:3;grid-row:1/3;display:flex;flex-direction:column}
+.shots .chatfig .shot{aspect-ratio:auto;flex:1;min-height:0}
+.chatfig .shot img{object-fit:contain;object-position:center top;position:absolute;inset:0}
+.shots figure:first-child{grid-column:1/3}
+@media(max-width:700px){.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.shots figure:first-child{grid-column:1/3}.shots .chatfig{grid-column:2;grid-row:2/4}}
 .shots figure{margin:0}
 .shots .shot{border:0;aspect-ratio:4/3}
-.shots figure:first-child{grid-column:1/-1}.shots figure:first-child .shot{aspect-ratio:3/2}
+.shots figure:first-child .shot{aspect-ratio:3/2}
 .shots figcaption{font-size:13px;color:var(--on2);margin-top:6px}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:64px}
 .more article{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg);transition:transform .2s,box-shadow .2s}
@@ -271,6 +277,7 @@ button.shot{display:block;width:100%;padding:0;cursor:zoom-in;position:relative;
 <figure><div class="shot"><img src="images/agency-home.jpg" alt="Insurance agency website homepage with hero, coverage picker and AI chat bubble" width="1400" height="935"></div><figcaption>Homepage with the AI chat assistant</figcaption></figure>
 <figure><div class="shot"><img src="images/agency-guide.jpg" alt="Free coverage guide pop-up form" width="884" height="593" loading="lazy"></div><figcaption>Lead magnet pop-up</figcaption></figure>
 <figure><div class="shot"><img src="images/agency-quote.jpg" alt="Request a free quote form" width="730" height="840" loading="lazy"></div><figcaption>Quote request form</figcaption></figure>
+<figure class="chatfig"><div class="shot"><img src="images/agency-chatbot.jpg" alt="AI chat assistant greeting a visitor and asking what type of insurance they need" width="374" height="707" loading="lazy"></div><figcaption>AI chat assistant in action</figcaption></figure>
 </div>
 </div>
 
@@ -545,7 +552,8 @@ const G = {
  agency: [
   ['images/agency-home.jpg','Insurance agency: homepage with the AI chat assistant'],
   ['images/agency-guide.jpg','Insurance agency: free coverage guide pop-up'],
-  ['images/agency-quote.jpg','Insurance agency: quote request form']
+  ['images/agency-quote.jpg','Insurance agency: quote request form'],
+  ['images/agency-chatbot.jpg','Insurance agency: AI chat assistant answering a visitor','fit']
  ],
  agencysocial: [
   ['images/agency-christmas.jpg','Insurance agency: Merry Christmas post with a Spanish greeting'],
